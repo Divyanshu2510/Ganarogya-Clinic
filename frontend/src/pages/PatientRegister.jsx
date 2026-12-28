@@ -4,10 +4,13 @@ import { Link, useNavigate } from "react-router-dom";
 import { CheckCircle, Mail, User, Phone } from "lucide-react";
 import api from "../services/api";
 
+// import { CheckCircle, Mail, User, Phone } from "lucide-react";
+
 export default function PatientRegister() {
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
+    
     username: "",
     email: "",
     phone: ""
@@ -20,7 +23,8 @@ export default function PatientRegister() {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-
+  const emailValid =
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim());
   useEffect(() => {
     if (wait <= 0) return;
 
@@ -140,18 +144,46 @@ export default function PatientRegister() {
               />
             </div>
 
-            <label>Email Address</label>
-            <div className="field">
-              <Mail size={18} />
-              <input
-                type="email"
-                name="email"
-                placeholder="Enter your email"
-                value={form.email}
-                onChange={updateField}
-                required
-              />
-            </div>
+
+<label>Email Address</label>
+
+<div className={`field ${emailValid ? "email-verified" : ""}`}>
+  <Mail size={18} />
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Enter your email address"
+    value={form.email}
+    onChange={(e) => {
+      setForm({
+        ...form,
+        email: e.target.value
+      });
+
+      setVerified(false);
+      setOtpSent(false);
+      setOtp("");
+      setMessage("");
+      setError("");
+    }}
+    required
+  />
+
+  {emailValid && (
+    <CheckCircle
+      size={23}
+      className="green-tick"
+    />
+  )}
+</div>
+
+{emailValid && (
+  <p className="email-verified-message">
+    ✓ Valid email format
+  </p>
+)}
+
 
             <label>Phone Number (Optional)</label>
             <div className="field">
