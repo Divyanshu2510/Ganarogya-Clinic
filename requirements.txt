@@ -1,0 +1,10 @@
+
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+psycopg[binary]
+python-dotenv
+Flask-JWT-Extended
+Authlib
+Werkzeug
+Flask-Mail

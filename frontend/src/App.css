@@ -1,0 +1,622 @@
+
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f3f8f8;
+  color: #183b3a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* ==============================
+   HOME PAGE
+================================ */
+
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0faf8, #eef5fc);
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #087f75;
+}
+
+.nav-link {
+  color: #087f75;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.nav-link:hover {
+  color: #055c55;
+}
+
+.hero {
+  max-width: 1100px;
+  margin: 65px auto;
+  padding: 20px;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 680px;
+  margin: auto;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #087f75;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin: 20px 0;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  font-weight: 800;
+  color: #183b3a;
+}
+
+.hero h1 span {
+  color: #087f75;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* ==============================
+   PORTAL CARDS
+================================ */
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 850px;
+  margin: 50px auto;
+}
+
+.portal-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.09);
+}
+
+.portal-card > svg {
+  color: #087f75;
+  margin-bottom: 18px;
+}
+
+.portal-card h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.portal-card p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.primary-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 14px;
+  margin-top: 22px;
+  border-radius: 9px;
+  color: #ffffff;
+  background: #087f75;
+  font-weight: 700;
+  transition: background 0.2s ease;
+}
+
+.primary-link:hover {
+  background: #05665e;
+}
+
+.secondary-link {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  color: #087f75;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.secondary-link:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+
+/* ==============================
+   AUTHENTICATION PAGE
+================================ */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 15px;
+  background: linear-gradient(135deg, #e1f5f2, #edf4fc);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+.back-link {
+  color: #087f75;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #183b3a;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+
+/* ==============================
+   FORM LABELS
+================================ */
+
+.auth-card label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* ==============================
+   INPUT FIELDS
+================================ */
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d9e2e8;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #183b3a;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card input:focus {
+  border-color: #087f75;
+  box-shadow: 0 0 0 3px rgba(8, 127, 117, 0.10);
+}
+
+.auth-card input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* ==============================
+   ICON INPUT FIELDS
+================================ */
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 13px;
+  border: 1px solid #d9e2e8;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.field:focus-within {
+  border-color: #087f75;
+  box-shadow: 0 0 0 3px rgba(8, 127, 117, 0.10);
+}
+
+.field svg {
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.field input {
+  border: none;
+  box-shadow: none;
+}
+
+.field input:focus {
+  border: none;
+  box-shadow: none;
+}
+
+
+/* ==============================
+   PASSWORD INPUT + EYE BUTTON
+================================ */
+
+.password-heading {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.password-heading > svg {
+  color: #087f75;
+  margin-bottom: 10px;
+}
+
+.email-display {
+  color: #087f75;
+  font-size: 14px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding: 14px 50px 14px 14px;
+}
+
+.auth-card .eye-button {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  background: transparent;
+  border: none;
+}
+
+.auth-card .eye-button:hover {
+  color: #087f75;
+  background: transparent;
+}
+
+
+/* ==============================
+   PASSWORD MATCH MESSAGE
+================================ */
+
+.match-success {
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 9px;
+}
+
+.match-error {
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 9px;
+}
+
+.password-hint {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  background: #087f75;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.auth-card button:hover:not(:disabled) {
+  background: #05665e;
+}
+
+.auth-card button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.auth-card button:disabled {
+  background: #8abbb5;
+}
+
+
+/* ==============================
+   SECONDARY BUTTON
+================================ */
+
+.auth-card .secondary-button {
+  background: #e5f4f1;
+  color: #087f75;
+}
+
+.auth-card .secondary-button:hover:not(:disabled) {
+  background: #d2ebe6;
+}
+
+
+/* ==============================
+   OTP VERIFICATION
+================================ */
+
+.email-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 13px;
+  background: #f1f5f9;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+
+.email-info svg {
+  flex-shrink: 0;
+  color: #087f75;
+}
+
+.otp-field {
+  text-align: center;
+  letter-spacing: 8px;
+  font-size: 22px !important;
+  font-weight: 700;
+}
+
+
+/* ==============================
+   EMAIL VERIFIED SUCCESS
+================================ */
+
+.verified-panel {
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 25px;
+  border-radius: 12px;
+  background: #effcf3;
+}
+
+.verified-panel svg {
+  color: #16a34a;
+}
+
+.verified-panel h2 {
+  color: #15803d;
+  margin: 15px 0 10px;
+}
+
+.verified-panel p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* ==============================
+   PASSWORD CREATED SUCCESS
+================================ */
+
+.password-success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px;
+  border-radius: 9px;
+  color: #15803d;
+  background: #effcf3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* ==============================
+   ERROR AND SUCCESS MESSAGES
+================================ */
+
+.error {
+  color: #dc2626;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+.success {
+  color: #15803d;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+
+/* ==============================
+   BOTTOM LINKS
+================================ */
+
+.bottom-link {
+  text-align: center;
+  margin-top: 25px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.bottom-link a {
+  color: #087f75;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.bottom-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .hero {
+    margin: 35px auto;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .portal-grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .navbar {
+    height: 65px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .hero {
+    padding: 15px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .portal-card {
+    padding: 25px;
+  }
+
+  .auth-page {
+    padding: 15px;
+  }
+
+  .auth-card {
+    padding: 24px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 24px;
+  }
+
+}
