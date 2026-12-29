@@ -620,3 +620,23 @@ footer {
   }
 
 }
+
+/* Verified email field */
+
+.email-verified {
+  border: 1px solid #16a34a !important;
+  background: #f0fdf4;
+}
+
+.green-tick {
+  color: #16a34a;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.email-verified-message {
+  color: #16a34a;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+}
