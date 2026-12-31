@@ -6,7 +6,7 @@ import PatientRegister from "./pages/PatientRegister";
 import PatientLogin from "./pages/PatientLogin";
 import CreatePassword from "./pages/CreatePassword";
 import StaffLogin from "./pages/StaffLogin";
-
+import PatientDashboard from "./pages/PatientDashboard";
 import "./App.css";
 
 function App() {
@@ -24,6 +24,11 @@ function App() {
         <Route
           path="/patient-login"
           element={<PatientLogin />}
+        />
+
+        <Route
+          path="/patient-dashboard"
+          element={<PatientDashboard />}
         />
 
         <Route
